@@ -1,5 +1,9 @@
 <div align="center">
  
+<img src="https://raw.githubusercontent.com/Vyrex1/Vyrex1/main/assets/arcade-banner.svg" alt="Code Build Ship - arcade banner" width="100%" />
+ 
+<br/>
+ 
 # Hey, I'm Vyrex 👋
  
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Minecraft+Developer+%E2%9B%8F%EF%B8%8F;I+build+plugins+and+server+systems;Turning+ideas+into+playable+worlds" alt="typing" />
