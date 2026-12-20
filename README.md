@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="https://raw.githubusercontent.com/Vyrex1/Vyrex1/main/assets/arcade-banner.svg" alt="Code Build Ship - arcade banner" width="100%" />
+<img src="assets/arcade-banner.svg" alt="Code Build Ship - arcade banner" width="100%" />
  
 <br/>
  
@@ -29,7 +29,7 @@
     </td>
     <td align="center">
       <a href="https://github.com/Vyrex1?tab=following">
-        <img src="https://img.shields.io/github/following/Vyrex1?label=FOLLOWING&style=for-the-badge&logo=github&logoColor=a78bfa&labelColor=0f172a&color=1e293b" />
+        <img src="https://img.shields.io/badge/STATUS-ONLINE-22c55e?style=for-the-badge&logo=github&logoColor=22c55e&labelColor=0f172a" />
       </a>
     </td>
   </tr>
