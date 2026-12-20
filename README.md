@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="assets/Banner.svg" alt="Code Build Ship - Banner" width="100%" />
+<img src="./assets/Banner.svg" alt="Code Build Ship - arcade banner" width="100%">
  
 <br/>
  
