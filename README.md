@@ -76,21 +76,23 @@
  
 ---
  
-## 💻 Languages
  
+## 💻 Languages
+
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,cpp,kotlin,html,ts,cs,nodejs,rust,go,css,py,js&perline=5" alt="Programming Languages" />
+    <img src="https://skillicons.dev/icons?i=java,cpp,kotlin,html,ts,cs,nodejs,rust,go,css,py,js,php,lua,bash&perline=15" alt="Programming Languages" />
   </a>
 </p>
 
- 
 ---
- 
+
 ## ✍️ Editors & IDEs
- 
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=idea,vscode,eclipse,vim,androidstudio&perline=5" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=idea,vscode,visualstudio,eclipse,androidstudio,clion,webstorm,neovim,vim,sublime&perline=10" alt="Editors and IDEs" />
+  </a>
 </p>
  
 ---
