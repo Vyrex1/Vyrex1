@@ -81,7 +81,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,cpp,kotlin,html,ts,cs,nodejs,rust,go,css,py,js,php,lua,bash&perline=15" alt="Programming Languages" />
+    <img src="https://skillicons.dev/icons?i=java,cpp,kotlin,html,ts,cs,nodejs,rust,go,css,py,js,bash&perline=15" alt="Programming Languages" />
   </a>
 </p>
 
