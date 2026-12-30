@@ -79,7 +79,7 @@
 ## 💻 Languages
  
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,html,css,python,js&perline=4" />
+  <img src="https://skillicons.dev/icons?i=java,html,css,python,js&perline=1" />
 </p>
  
 ---
